@@ -1,0 +1,19 @@
+.circle1{
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  background: #1E7A3E;
+  border-radius: 50%;
+}
+.circle2{
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  background: #2D5FA3;
+  border-radius: 50%;
+  margin-left: -8px;
+}
+header b{
+  color: #1E7A3E;
+  font-size: 22px;
+}
